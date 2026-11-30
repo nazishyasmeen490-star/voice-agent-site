@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nazish Yasmeen — AI call agent for local businesses</title>
+<meta name="description" content="An AI call agent that answers your calls, books appointments, answers FAQs and hands off to a human. English, Urdu and Arabic. Free 7-day pilot.">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nazish Yasmeen — AI call agent for local businesses">
+<meta property="og:description" content="Never miss a customer call again. Answers in English, Urdu and Arabic. Free 7-day pilot.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://nazishyasmeen490-star.github.io/voice-agent-site/">
+<meta property="og:url" content="https://nazishyasmeen490-star.github.io/voice-agent-site/">
+<meta property="og:site_name" content="Nazish Yasmeen">
+<!-- Optional: add an og:image (1200x630 PNG hosted in this repo) for a richer WhatsApp/LinkedIn preview. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%99%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Nazish Yasmeen — AI Call Agent","url":"https://nazishyasmeen490-star.github.io/voice-agent-site/","description":"An AI call agent that answers phone calls for local businesses, books appointments, answers FAQs and hands off to a human when needed. English, Urdu and Arabic.","email":"nazishyasmeen490@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Rawalpindi","addressCountry":"PK"},"areaServed":["Pakistan","United Arab Emirates","Saudi Arabia","Qatar","United Kingdom","Australia"],"availableLanguage":["English","Urdu","Arabic"],"founder":{"@type":"Person","name":"Nazish Yasmeen","jobTitle":"AI automation developer","sameAs":["https://www.linkedin.com/in/nazish-yasmeen-a3b755439/","https://github.com/nazishyasmeen490-star/"]},"sameAs":["https://www.linkedin.com/in/nazish-yasmeen-a3b755439/","https://github.com/nazishyasmeen490-star/"]}
+</script>
+<style>
+:root{
+  --bg:#0B0F14; --surface:#121923; --card:rgba(18,25,35,.72); --field:#0E141C;
+  --accent:#2DE2C5; --accent-text:#2DE2C5; --on-accent:#0B0F14;
+  --text:#E6EDF3; --muted:#8B98A5; --border:rgba(230,237,243,.12); --border-strong:rgba(45,226,197,.45);
+  --glow:0 0 32px rgba(45,226,197,.28); --ph-bg:rgba(255,196,0,.16); --ph-line:#E8B100;
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:40px; --s6:48px; --s8:64px; --s12:96px;
+  --r:16px; --t:240ms;
+  --f-en:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --f-ar:'Noto Naskh Arabic','Inter','Segoe UI',Tahoma,'Geeza Pro',serif;
+  --f-ur:'Noto Nastaliq Urdu','Noto Naskh Arabic','Jameel Noori Nastaleeq','Urdu Typesetting','Inter',serif;
+  --f-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:light){
+  :root{
+    --bg:#F4F8FA; --surface:#FFFFFF; --card:rgba(255,255,255,.8); --field:#FFFFFF;
+    --accent:#0FA58E; --accent-text:#0B7F70; --on-accent:#FFFFFF;
+    --text:#0F1720; --muted:#4A5866; --border:rgba(15,23,32,.14); --border-strong:rgba(11,127,112,.5);
+    --glow:0 0 32px rgba(15,165,142,.22); --ph-bg:rgba(255,196,0,.28); --ph-line:#9A7400;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--f-en);font-size:1rem;line-height:1.6;overflow-x:hidden;
+  background-image:radial-gradient(60rem 30rem at 50% -10%,rgba(45,226,197,.10),transparent 70%)}
+html[lang=ar] body{font-family:var(--f-ar);font-size:1.0625rem;line-height:1.75}
+html[lang=ur] body{font-family:var(--f-ur);font-size:1.0625rem;line-height:1.9}
+html[lang=ur] h1,html[lang=ur] h2,html[lang=ur] h3{line-height:1.8}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{line-height:1.5}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ur] h1,html[lang=ur] h2,html[lang=ur] h3,html[lang=ar] .eyebrow,html[lang=ur] .eyebrow{letter-spacing:0}
+img,svg{max-width:100%}
+a{color:var(--accent-text);text-underline-offset:3px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;font-weight:700}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;inset-inline-start:var(--s2);top:-80px;background:var(--accent);color:var(--on-accent);padding:var(--s1) var(--s2);border-radius:8px;z-index:100;font-weight:600}
+.skip:focus{top:var(--s1)}
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[dir=rtl] .mirror{transform:scaleX(-1)}
+bdi,.ltr{unicode-bidi:isolate}
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:20px}
+section{padding-block:var(--s8);scroll-margin-top:72px}
+@media (min-width:768px){section{padding-block:var(--s12)}}
+.eyebrow{display:inline-flex;align-items:center;gap:var(--s1);font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text);margin-bottom:var(--s2)}
+.sec-head{max-width:720px;margin-bottom:var(--s5)}
+.sec-head h2{font-size:clamp(1.75rem,4.5vw,2.75rem)}
+.sec-head p{margin-top:var(--s2);color:var(--muted);font-size:1.0625rem}
+.ph{background:var(--ph-bg);border:1px dashed var(--ph-line);border-radius:6px;padding:0 6px;font-size:.92em;color:var(--text)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s1);min-height:48px;padding:12px 24px;border-radius:999px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform var(--t),box-shadow var(--t),background var(--t),border-color var(--t)}
+.btn-primary{background:var(--accent);color:var(--on-accent);box-shadow:var(--glow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 0 44px rgba(45,226,197,.45)}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--border)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent-text)}
+.btn-sm{min-height:40px;padding:8px 16px;font-size:.9375rem}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:var(--bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--border)}
+.bar{display:flex;align-items:center;gap:var(--s2);min-height:64px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--text);text-decoration:none;font-size:1.0625rem;margin-inline-end:auto}
+.brand .mark{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:rgba(45,226,197,.14);border:1px solid var(--border-strong);color:var(--accent-text)}
+nav.main{display:none}
+nav.main ul{display:flex;gap:var(--s1)}
+nav.main a{display:block;padding:8px 12px;border-radius:8px;color:var(--muted);text-decoration:none;font-size:.9375rem;font-weight:500;transition:color var(--t),background var(--t)}
+nav.main a:hover{color:var(--text);background:rgba(127,127,127,.12)}
+.hdr-cta{display:none}
+.menu-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--border);background:transparent;color:var(--text);cursor:pointer}
+.drawer{display:none;border-top:1px solid var(--border);padding:var(--s2) 0 var(--s3)}
+.drawer.open{display:block}
+.drawer a.l{display:block;padding:12px 4px;color:var(--text);text-decoration:none;border-bottom:1px solid var(--border);font-weight:500}
+.drawer .btn{margin-top:var(--s2);width:100%}
+@media (max-width:430px){.bar{gap:8px}.brand span:last-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.lang button{min-width:36px;padding:4px 8px}}
+@media (min-width:1100px){nav.main{display:block}.hdr-cta{display:inline-flex}.menu-btn,.drawer{display:none!important}}
+/* language switch */
+.lang{display:inline-flex;border:1px solid var(--border);border-radius:999px;padding:3px;background:var(--surface)}
+.lang button{min-height:36px;min-width:44px;padding:4px 12px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:.875rem;font-weight:600;cursor:pointer;transition:background var(--t),color var(--t);line-height:1.4}
+.lang button[lang=ur]{font-family:var(--f-ur);line-height:1.6;font-size:.9375rem}
+.lang button[lang=ar]{font-family:var(--f-ar);font-size:.9375rem}
+.lang button[lang=en]{font-family:var(--f-en)}
+.lang button:hover{color:var(--text)}
+.lang button[aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
+/* hero */
+.hero{padding-block:var(--s8) var(--s6);text-align:center;position:relative}
+.hero h1{font-size:clamp(2.25rem,8vw,4.5rem);max-width:15ch;margin-inline:auto}
+html[lang=ur] .hero h1,html[lang=ar] .hero h1{max-width:18ch}
+.hero .sub{max-width:40rem;margin:var(--s3) auto 0;font-size:clamp(1.0625rem,2.4vw,1.25rem);color:var(--muted)}
+.hero .eyebrow{padding:6px 14px;border:1px solid var(--border);border-radius:999px;background:var(--card)}
+.cta-row{display:flex;flex-wrap:wrap;gap:var(--s2);justify-content:center;margin-top:var(--s4)}
+.hero .note{margin-top:var(--s2);color:var(--muted);font-size:.9375rem}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s1);justify-content:center;margin-top:var(--s3)}
+.chips li{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;border:1px solid var(--border);background:var(--card);font-size:.875rem}
+.chips .ico{width:16px;height:16px;color:var(--accent-text)}
+.wave{display:flex;align-items:center;justify-content:center;gap:3px;height:120px;margin-top:var(--s5);padding-inline:4px}
+.wave i{flex:1 1 0;max-width:5px;min-width:2px;height:calc(var(--h)*1%);border-radius:4px;background:linear-gradient(to bottom,var(--accent),rgba(45,226,197,.25));opacity:.85;transform:scaleY(.35);animation:pulse 2.6s ease-in-out infinite;animation-delay:calc(var(--i)*-110ms);transition:opacity var(--t)}
+.wave.active i{animation-duration:.8s;opacity:1;box-shadow:0 0 12px rgba(45,226,197,.55)}
+@keyframes pulse{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+/* cards */
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:var(--s3);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:border-color var(--t),transform var(--t),box-shadow var(--t)}
+.card:hover{border-color:var(--border-strong)}
+.grid{display:grid;gap:var(--s2);grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card .ic{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:12px;background:rgba(45,226,197,.12);border:1px solid var(--border-strong);color:var(--accent-text);margin-bottom:var(--s2)}
+.card h3{font-size:1.25rem;margin-bottom:var(--s1)}
+.card p{color:var(--muted)}
+/* calculator */
+.calc{display:grid;gap:var(--s3)}
+@media (min-width:900px){.calc{grid-template-columns:1.1fr .9fr;align-items:start}}
+.fields{display:grid;gap:var(--s2);grid-template-columns:1fr 1fr}
+.fields .full{grid-column:1/-1}
+@media (max-width:480px){.fields{grid-template-columns:1fr}}
+label,.lbl{display:block;font-size:.9375rem;font-weight:600;margin-bottom:6px}
+input,select{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--field);color:var(--text);font:inherit;font-size:1rem;transition:border-color var(--t),box-shadow var(--t)}
+input:hover,select:hover{border-color:var(--border-strong)}
+input[aria-invalid=true]{border-color:#FF6B6B}
+.slider-row{display:flex;align-items:center;gap:var(--s2)}
+input[type=range]{padding:0;min-height:32px;accent-color:var(--accent);border:0;background:transparent}
+.pct{min-width:3.5rem;text-align:end;font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent-text)}
+.result{text-align:start;border-color:var(--border-strong);box-shadow:var(--glow);position:sticky;top:88px}
+.result .big{display:inline-block;direction:ltr;unicode-bidi:isolate;font-size:clamp(2rem,7vw,3.25rem);font-weight:800;color:var(--accent-text);line-height:1.2;margin-block:var(--s1);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;max-width:100%}
+.result .small{color:var(--muted);font-size:.9375rem}
+.result .btn{margin-top:var(--s3)}
+/* demo */
+.two{display:grid;gap:var(--s3)}
+@media (min-width:900px){.two{grid-template-columns:1fr 1fr;align-items:start}}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;background:rgba(45,226,197,.14);border:1px solid var(--border-strong);color:var(--accent-text);font-size:.8125rem;font-weight:700;margin-bottom:var(--s2)}
+.demo-num{font-size:clamp(1.5rem,5vw,2rem);font-weight:800;margin-block:var(--s1)}
+.chat-head{display:flex;justify-content:space-between;align-items:center;gap:var(--s1);flex-wrap:wrap;margin-bottom:var(--s2)}
+.chat-head h3{font-size:1.125rem}
+.chat{display:flex;flex-direction:column;gap:10px;min-height:20rem}
+.msg{max-width:86%;padding:10px 14px;border-radius:16px;font-size:.96875rem;animation:pop var(--t) ease-out both;overflow-wrap:anywhere}
+.msg.a{align-self:flex-start;background:rgba(45,226,197,.12);border:1px solid var(--border-strong);border-end-start-radius:4px}
+.msg.c{align-self:flex-end;background:rgba(127,127,127,.14);border:1px solid var(--border);border-end-end-radius:4px}
+.msg small{display:block;font-size:.75rem;color:var(--muted);font-weight:600;margin-bottom:2px}
+.typing{display:inline-flex;gap:4px;align-items:center;min-height:20px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:blink 1s infinite ease-in-out}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes blink{0%,80%,100%{opacity:.25;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.note-s{color:var(--muted);font-size:.875rem;margin-top:var(--s2)}
+/* flow */
+.flow{position:relative}
+.track{position:absolute;background:var(--border);border-radius:2px;top:28px;inset-inline:10%;height:2px}
+.fill{height:100%;width:0;background:var(--accent);box-shadow:0 0 12px rgba(45,226,197,.6);border-radius:2px;transition:width 1.8s ease-out,height 1.8s ease-out}
+.flow.in .fill{width:100%}
+.steps{position:relative;display:grid;gap:var(--s4);grid-template-columns:1fr}
+.step{display:grid;grid-template-columns:56px 1fr;column-gap:var(--s2);align-items:start}
+.step .node{grid-row:1/3;position:relative;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--surface);border:1px solid var(--border-strong);color:var(--accent-text);box-shadow:var(--glow)}
+.step .n{position:absolute;top:-6px;inset-inline-end:-6px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.75rem;display:flex;align-items:center;justify-content:center;font-weight:700;font-style:normal}
+.step h3{font-size:1.125rem;align-self:end}
+.step p{color:var(--muted);font-size:.96875rem}
+.track-arrow{display:none}
+@media (max-width:899px){.track{inset-inline:27px auto;top:28px;bottom:28px;width:2px;height:auto}.fill{width:100%;height:0}.flow.in .fill{height:100%}}
+@media (min-width:900px){
+  .steps{grid-template-columns:repeat(5,1fr);gap:var(--s2)}
+  .step{display:block;text-align:center}
+  .step .node{margin:0 auto var(--s2)}
+  .step h3{margin-bottom:6px}
+  .track-arrow{display:block;position:absolute;top:17px;inset-inline-end:calc(10% - 12px);color:var(--accent-text)}
+}
+/* tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:var(--s1);margin-bottom:var(--s3)}
+.tabs button{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--muted);font:inherit;font-weight:600;cursor:pointer;transition:all var(--t)}
+.tabs button:hover{color:var(--text);border-color:var(--border-strong)}
+.tabs button[aria-selected=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent);box-shadow:var(--glow)}
+.panel h3{font-size:1rem;color:var(--accent-text);margin-bottom:var(--s2);text-transform:none}
+.qs li{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--border)}
+.qs li:last-child{border:0}
+.qs .ico{width:18px;height:18px;margin-top:5px;color:var(--accent-text)}
+.mini{display:flex;flex-direction:column;gap:10px}
+/* forms & misc */
+.pilot-card{max-width:760px;margin-inline:auto}
+.result-box{margin-top:var(--s3);padding:var(--s2);border:1px solid var(--border-strong);border-radius:12px;background:rgba(45,226,197,.08)}
+.result-box .cta-row{justify-content:flex-start;margin-top:var(--s2)}
+.err{color:#FF8A8A;margin-top:var(--s2);font-weight:600}
+@media (prefers-color-scheme:light){.err{color:#B3261E}}
+dl.stack{display:grid;gap:10px}
+dl.stack div{display:flex;justify-content:space-between;gap:var(--s2);padding-bottom:10px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+dl.stack dt{color:var(--muted)}
+.check li{display:flex;gap:10px;padding:6px 0}
+.check .ico{width:20px;height:20px;margin-top:4px;color:var(--accent-text)}
+.links{display:flex;flex-wrap:wrap;gap:var(--s1);margin-top:var(--s3)}
+.faq{max-width:820px}
+.faq-item{border:1px solid var(--border);border-radius:14px;background:var(--card);margin-bottom:var(--s1);overflow:hidden;transition:border-color var(--t)}
+.faq-item:hover,.faq-item.open{border-color:var(--border-strong)}
+.faq-item h3{font-size:1rem;letter-spacing:0}
+.faq-item button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:var(--s2);min-height:56px;padding:12px var(--s3);background:transparent;border:0;color:var(--text);font:inherit;font-weight:600;text-align:start;cursor:pointer}
+.faq-item button .ico{transition:transform var(--t);color:var(--accent-text)}
+.faq-item.open button .ico{transform:rotate(45deg)}
+.faq-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--t) ease}
+.faq-panel>div{overflow:hidden;visibility:hidden;transition:visibility 0s var(--t)}
+.faq-item.open .faq-panel{grid-template-rows:1fr}
+.faq-item.open .faq-panel>div{visibility:visible;transition-delay:0s}
+.faq-panel p{padding:0 var(--s3) var(--s3);color:var(--muted)}
+.final{text-align:center}
+.final .card{padding:var(--s6) var(--s3);border-color:var(--border-strong);box-shadow:var(--glow)}
+.final h2{font-size:clamp(1.75rem,5vw,3rem);max-width:18ch;margin-inline:auto}
+.final p{color:var(--muted);margin-top:var(--s2)}
+footer{border-top:1px solid var(--border);padding-block:var(--s5)}
+.foot{display:flex;flex-wrap:wrap;gap:var(--s3);justify-content:space-between;align-items:center}
+.foot ul{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.foot a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--text)}
+.foot .ico{width:20px;height:20px;color:var(--accent-text)}
+.fine{color:var(--muted);font-size:.875rem;margin-top:var(--s2);width:100%}
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity 600ms ease-out,transform 600ms ease-out}
+.js .reveal.in{opacity:1;transform:none}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .wave i{transform:scaleY(.7)}
+  .js .reveal{opacity:1;transform:none}
+  .flow .fill{width:100%;height:100%}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+<symbol id="i-missed" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/><path d="M23 1 15 9M15 3v6h6"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/><path d="m8.5 11.5 2 2 4-4"/></symbol>
+<symbol id="i-handoff" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="m17 11 2 2 4-4"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></symbol>
+<symbol id="i-consent" viewBox="0 0 24 24"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="M22 4 12 14l-3-3"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.7-4 3-9 3s-9-1.3-9-3M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-q" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+<symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-7a5.4 5.4 0 0 0-1.5-3.8 5 5 0 0 0-.1-3.7s-1.2-.4-3.9 1.4a13.4 13.4 0 0 0-7 0C6.3 1.5 5.1 1.9 5.1 1.9a5 5 0 0 0-.1 3.7A5.4 5.4 0 0 0 3.5 9.4c0 5.4 3.3 6.5 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="i-replay" viewBox="0 0 24 24"><path d="M1 4v6h6"/><path d="M3.5 15a9 9 0 1 0 2.1-9.4L1 10"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg class="ico"><use href="#i-mic"/></svg></span><span>Nazish Yasmeen</span></a>
+      <nav class="main" aria-label="Main">
+        <ul>
+          <li><a href="#calculator" data-i18n="nav_calc">Calculator</a></li>
+          <li><a href="#demo" data-i18n="nav_demo">Demo</a></li>
+          <li><a href="#how" data-i18n="nav_how">How it works</a></li>
+          <li><a href="#industries" data-i18n="nav_ind">Industries</a></li>
+          <li><a href="#pilot" data-i18n="nav_pilot">Free pilot</a></li>
+          <li><a href="#about" data-i18n="nav_about">Build log</a></li>
+          <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div data-lang-switch></div>
+      <a class="btn btn-primary btn-sm hdr-cta" href="#demo" data-demo-btn><span data-i18n="cta_demo">Try the demo</span></a>
+      <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="drawer" data-i18n-attr="aria-label:menu"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+    <div class="drawer" id="drawer">
+      <a class="l" href="#calculator" data-i18n="nav_calc">Calculator</a>
+      <a class="l" href="#demo" data-i18n="nav_demo">Demo</a>
+      <a class="l" href="#how" data-i18n="nav_how">How it works</a>
+      <a class="l" href="#industries" data-i18n="nav_ind">Industries</a>
+      <a class="l" href="#pilot" data-i18n="nav_pilot">Free pilot</a>
+      <a class="l" href="#about" data-i18n="nav_about">Build log</a>
+      <a class="l" href="#faq" data-i18n="nav_faq">FAQ</a>
+      <a class="btn btn-primary" href="#demo" data-demo-btn data-i18n="cta_demo">Try the demo</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<noscript><div class="wrap" style="padding-block:24px"><p>Please enable JavaScript to view this site.</p></div></noscript>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="hero_eyebrow">AI call agent for local businesses</p>
+    <h1 data-i18n="hero_h1">Never miss a customer call again.</h1>
+    <p class="sub" data-i18n="hero_sub"></p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#demo" data-demo-btn><span data-i18n="cta_demo">Try the demo</span><svg class="ico mirror" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-ghost" href="#pilot" data-i18n="cta_pilot">Book a free pilot</a>
+    </div>
+    <p class="note" data-i18n="hero_note">Answers in English, Urdu and Arabic.</p>
+    <ul class="chips">
+      <li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="chip1"></span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg><span data-i18n="chip2"></span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-q"/></svg><span data-i18n="chip3"></span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-handoff"/></svg><span data-i18n="chip4"></span></li>
+    </ul>
+    <div class="wave" id="wave" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section id="problem">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">01</p><h2 data-i18n="prob_h"></h2><p data-i18n="prob_sub"></p></div>
+    <div class="grid">
+      <article class="card reveal"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-missed"/></svg></span><h3 data-i18n="p1_t"></h3><p data-i18n="p1_d"></p></article>
+      <article class="card reveal"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-moon"/></svg></span><h3 data-i18n="p2_t"></h3><p data-i18n="p2_d"></p></article>
+      <article class="card reveal"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span><h3 data-i18n="p3_t"></h3><p data-i18n="p3_d"></p></article>
+    </div>
+  </div>
+</section>
+
+<section id="calculator">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">02</p><h2 data-i18n="calc_h"></h2><p data-i18n="calc_sub"></p></div>
+    <div class="calc reveal">
+      <form class="card" id="calcForm" novalidate onsubmit="return false">
+        <div class="fields">
+          <div><label for="cCalls" data-i18n="c_calls"></label><input id="cCalls" type="number" inputmode="numeric" min="0" step="1" value="30"></div>
+          <div><label for="cDays" data-i18n="c_days"></label><input id="cDays" type="number" inputmode="numeric" min="0" step="1" value="26"></div>
+          <div class="full"><label for="cPct" data-i18n="c_missed"></label>
+            <div class="slider-row"><input id="cPct" type="range" min="0" max="100" step="1" value="20"><output class="pct" id="cPctOut" for="cPct">20%</output></div></div>
+          <div><label for="cVal" data-i18n="c_value"></label><input id="cVal" type="number" inputmode="decimal" min="0" step="any" value="5000"></div>
+          <div><label for="cCur" data-i18n="c_cur"></label>
+            <select id="cCur"><option>PKR</option><option>AED</option><option>SAR</option><option>GBP</option><option>AUD</option><option>USD</option></select></div>
+        </div>
+      </form>
+      <div class="card result">
+        <p class="small" data-i18n="c_result"></p>
+        <p class="big" id="cOut" aria-hidden="true">0</p>
+        <span class="sr-only" id="cSr" aria-live="polite"></span>
+        <p class="small" id="cMissed"></p>
+        <p class="note-s"><strong data-i18n="c_note">Estimate only. Based on your inputs.</strong><br><span data-i18n="c_note2"></span></p>
+        <a class="btn btn-primary" href="#demo" data-demo-btn><span data-i18n="c_cta"></span><svg class="ico mirror" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">03</p><h2 data-i18n="demo_h"></h2><p data-i18n="demo_sub"></p></div>
+    <div class="two">
+      <div class="card reveal">
+        <div id="demoSoon">
+          <span class="badge"><svg class="ico" style="width:16px;height:16px" aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="demo_badge"></span></span>
+          <h3 data-i18n="demo_card_t"></h3>
+          <p style="margin-top:8px" data-i18n="demo_card_d"></p>
+          <a class="btn btn-primary" style="margin-top:24px" href="#pilot" data-i18n="cta_pilot"></a>
+        </div>
+        <div id="demoLive" hidden>
+          <span class="badge"><span data-i18n="demo_call"></span></span>
+          <p class="demo-num"><bdi dir="ltr" id="demoNum"></bdi></p>
+          <a class="btn btn-primary" id="demoTel" href="#"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="demo_call"></span></a>
+        </div>
+      </div>
+      <div class="card reveal" id="chatCard">
+        <div class="chat-head"><h3 data-i18n="chat_label">Sample conversation</h3>
+          <button class="btn btn-ghost btn-sm" type="button" id="replay"><svg class="ico" style="width:18px;height:18px" aria-hidden="true"><use href="#i-replay"/></svg><span data-i18n="replay"></span></button></div>
+        <div class="chat" id="chat" role="log" aria-label="Sample conversation"></div>
+        <p class="note-s" data-i18n="chat_note"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">04</p><h2 data-i18n="how_h"></h2><p data-i18n="how_sub"></p></div>
+    <div class="flow reveal" id="flow">
+      <div class="track" aria-hidden="true"><div class="fill"></div></div>
+      <svg class="ico mirror track-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </div>
+</section>
+
+<section id="industries">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">05</p><h2 data-i18n="ind_h"></h2><p data-i18n="ind_sub"></p></div>
+    <div class="reveal">
+      <div class="tabs" id="tablist" role="tablist"></div>
+      <div class="card panel" id="tabpanel" role="tabpanel" tabindex="0"></div>
+      <p class="note-s" data-i18n="ind_note"></p>
+    </div>
+  </div>
+</section>
+
+<section id="trust">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">06</p><h2 data-i18n="trust_h"></h2><p data-i18n="trust_sub"></p></div>
+    <div class="grid">
+      <article class="card reveal"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-globe"/></svg></span><h3 data-i18n="t1_t"></h3><p data-i18n="t1_d"></p></article>
+      <article class="card reveal"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-consent"/></svg></span><h3 data-i18n="t2_t"></h3><p data-i18n="t2_d"></p></article>
+      <article class="card reveal"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg></span><h3 data-i18n="t3_t"></h3><p data-i18n="t3_d"></p></article>
+      <article class="card reveal"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-db"/></svg></span><h3 data-i18n="t4_t"></h3><p><span class="ph" dir="ltr">[WHERE DATA IS STORED: region + provider]</span></p></article>
+      <article class="card reveal"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#i-handoff"/></svg></span><h3 data-i18n="t5_t"></h3><p data-i18n="t5_d"></p></article>
+    </div>
+  </div>
+</section>
+
+<section id="pilot">
+  <div class="wrap">
+    <div class="card pilot-card reveal">
+      <span class="badge" data-i18n="pilot_badge"></span>
+      <h2 style="font-size:clamp(1.75rem,4.5vw,2.5rem)" data-i18n="pilot_h"></h2>
+      <p style="color:var(--muted);margin:16px 0 24px" data-i18n="pilot_sub"></p>
+      <form id="pilotForm" novalidate>
+        <div class="fields">
+          <div><label for="fName" data-i18n="f_name"></label><input id="fName" name="name" autocomplete="name" required></div>
+          <div><label for="fBiz" data-i18n="f_biz"></label><input id="fBiz" name="business" autocomplete="organization" required></div>
+          <div><label for="fPhone" data-i18n="f_phone"></label><input id="fPhone" name="phone" type="tel" dir="ltr" inputmode="tel" autocomplete="tel" required></div>
+          <div><label for="fType" data-i18n="f_type"></label><select id="fType" name="type" required></select></div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="margin-top:24px"><span data-i18n="f_submit"></span></button>
+        <p class="note-s" data-i18n="f_help"></p>
+        <p class="err" id="fErr" role="alert" hidden data-i18n="f_err"></p>
+        <div class="result-box" id="fOk" tabindex="-1" hidden>
+          <p><strong data-i18n="f_ready"></strong></p>
+          <div class="cta-row">
+            <a class="btn btn-primary" id="waLink" href="#" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="f_wa"></span></a>
+            <a class="btn btn-ghost" id="mailLink" href="#"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="f_mail"></span></a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow" data-i18n="about_role"></p><h2 data-i18n="about_h"></h2><p data-i18n="about_story"></p></div>
+    <div class="two">
+      <div class="card reveal">
+        <h3 data-i18n="stack_h"></h3>
+        <dl class="stack" style="margin-top:16px">
+          <div><dt data-i18n="s_llm"></dt><dd><span class="ph" dir="ltr">[LLM provider]</span></dd></div>
+          <div><dt data-i18n="s_stt"></dt><dd><span class="ph" dir="ltr">[Speech-to-text provider]</span></dd></div>
+          <div><dt data-i18n="s_tts"></dt><dd><span class="ph" dir="ltr">[Text-to-speech provider]</span></dd></div>
+          <div><dt data-i18n="s_tel"></dt><dd><span class="ph" dir="ltr">[Telephony provider]</span></dd></div>
+          <div><dt data-i18n="s_cal"></dt><dd><span class="ph" dir="ltr">[Calendar API]</span></dd></div>
+        </dl>
+        <div class="links">
+          <a class="btn btn-ghost btn-sm" href="https://github.com/nazishyasmeen490-star/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span data-i18n="gh"></span></a>
+          <a class="btn btn-primary btn-sm" id="videoLink" href="#" target="_blank" rel="noopener" hidden><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="video"></span></a>
+          <span class="badge" id="videoSoon" style="margin:0" data-i18n="video_soon"></span>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3 data-i18n="built_h"></h3>
+        <ul class="check" id="builtList" style="margin:16px 0 24px"></ul>
+        <h3 data-i18n="lessons_h"></h3>
+        <ul class="check" id="lessonList" style="margin-top:16px"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">FAQ</p><h2 data-i18n="faq_h"></h2></div>
+    <div class="faq reveal" id="faqList"></div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap">
+    <div class="card reveal">
+      <h2 data-i18n="cta_h"></h2>
+      <p data-i18n="cta_sub"></p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#demo" data-demo-btn><span data-i18n="cta_demo">Try the demo</span></a>
+        <a class="btn btn-ghost" href="#pilot" data-i18n="cta_pilot">Book a free pilot</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <p><strong data-i18n="foot_built">Built by Nazish Yasmeen.</strong></p>
+      </div>
+      <ul aria-label="Contact" data-i18n-attr="aria-label:foot_contact">
+        <li><a href="mailto:nazishyasmeen490@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><bdi dir="ltr">nazishyasmeen490@gmail.com</bdi></a></li>
+        <li><a href="https://www.linkedin.com/in/nazish-yasmeen-a3b755439/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a></li>
+        <li><a href="https://github.com/nazishyasmeen490-star/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></li>
+      </ul>
+      <div data-lang-switch></div>
+      <p class="fine">© 2026 Nazish Yasmeen · Rawalpindi, Pakistan</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+'use strict';
+/* ===== Settings: replace these before publishing ===== */
+var DEMO_PHONE = "";          /* e.g. "+92 300 0000000". Leave empty to show "Demo coming soon". */
+var WHATSAPP_NUMBER = "";     /* digits only with country code, e.g. "923001234567" */
+var VIDEO_URL = "";           /* walkthrough video link. Leave empty to show "coming soon". */
+var EMAIL = "nazishyasmeen490@gmail.com";
+
+/* ===== Copy for every language. Placeholders are written as [[like this]] ===== */
+var T = {};
+
+/* NATIVE SPEAKER REVIEW: English is the source copy. */
+T.en = {
+meta_title:"Nazish Yasmeen — AI call agent for local businesses",
+meta_desc:"An AI call agent that answers your calls, books appointments, answers FAQs and hands off to a human. English, Urdu and Arabic. Free 7-day pilot.",
+skip:"Skip to content", menu:"Menu", aria_lang:"Language",
+nav_calc:"Calculator", nav_demo:"Demo", nav_how:"How it works", nav_ind:"Industries", nav_pilot:"Free pilot", nav_about:"Build log", nav_faq:"FAQ",
+cta_demo:"Try the demo", cta_pilot:"Book a free pilot",
+hero_eyebrow:"AI call agent for local businesses",
+hero_h1:"Never miss a customer call again.",
+hero_sub:"An AI agent answers your phone, books appointments and answers common questions, so every caller gets a reply.",
+hero_note:"Answers in English, Urdu and Arabic.",
+chip1:"Answers calls", chip2:"Books appointments", chip3:"Answers FAQs", chip4:"Hands off to a human",
+prob_h:"Missed calls are missed customers.", prob_sub:"Three ways a busy phone costs you bookings.",
+p1_t:"Calls go unanswered", p1_d:"You are with a patient or a client, and the phone keeps ringing. Some callers simply try the next business.",
+p2_t:"After-hours calls", p2_d:"Customers call in the evening and on weekends, when nobody is there to pick up.",
+p3_t:"Overloaded reception", p3_d:"One person cannot greet visitors, take bookings and answer questions at once. Callers end up waiting.",
+calc_h:"What do missed calls cost you?", calc_sub:"Enter your numbers. The estimate updates as you type.",
+c_calls:"Calls per day", c_missed:"Percent of calls missed", c_value:"Value of one booking", c_days:"Working days per month", c_cur:"Currency",
+c_result:"Estimated revenue lost per month", c_missedcalls:"About {n} missed calls per month",
+c_note:"Estimate only. Based on your inputs.", c_note2:"Counts each missed call as one lost booking.", c_cta:"See how the agent helps",
+demo_h:"Hear it for yourself.", demo_sub:"A live demo line is on its way. Meanwhile, read how a typical call goes.",
+demo_badge:"Demo coming soon", demo_card_t:"Live demo: coming soon", demo_card_d:"I'm setting up the demo line. Leave your details in the pilot form and I'll message you when it's ready.",
+demo_call:"Call the demo line",
+chat_label:"Sample conversation", chat_note:"An illustrative example, not a real customer call.", replay:"Replay",
+how_h:"From first ring to confirmed booking", how_sub:"Five steps, start to finish.",
+steps:[["Call comes in","A customer dials your business number."],["Agent answers","It greets the caller and listens to what they need."],["Booking saved","The appointment goes straight into your calendar."],["WhatsApp confirmation","The customer receives a confirmation on WhatsApp."],["Human handoff","Tricky or sensitive calls go to your team."]],
+ind_h:"Built for businesses that live on the phone.", ind_sub:"Pick your industry to see typical questions.",
+ind_q:"Typical questions", ind_ex:"Sample exchange", ind_note:"The agent answers from the information you give it. Anything else goes to a person.",
+tabs:[
+ {n:"Dental and cosmetic clinics", q:["Can I book a cleaning this week?","What are your opening hours?","Where is the clinic?","Do you offer teeth whitening?"], x:[["c","Can I book a whitening consultation?"],["a","Yes. Is tomorrow afternoon or Friday morning better?"],["c","Friday morning."],["a","Friday at 10:30 is free. May I have your name and number?"]]},
+ {n:"Salons and gyms", q:["Is there a haircut slot on Saturday?","What membership options do you have?","What time do you close?","Is there a ladies-only session?"], x:[["c","Do you have a haircut slot on Saturday?"],["a","Saturday at 2 pm and 4 pm are open. Which suits you?"],["c","4 pm, please."],["a","Booked. I'll send a confirmation on WhatsApp."]]},
+ {n:"Academies", q:["When does the next batch start?","Which subjects and grades do you teach?","Can my child attend a trial class?","Where is the centre?"], x:[["c","When does the next maths batch start?"],["a","The next Class 9 batch starts on the first Monday of next month."],["c","Can my son try one class first?"],["a","Yes, I can book a trial class. What is his name and grade?"]]},
+ {n:"Workshops and real estate", q:["Can I bring my car in tomorrow?","How long does a service take?","Is the 3-bedroom flat still available?","Can I view the property on Sunday?"], x:[["c","Is the 3-bedroom flat still available?"],["a","I can check the listing for you. Would you like a viewing on Sunday?"],["c","What is the lowest price you will accept?"],["a","That is a decision for our consultant. I'll pass your question on and they will call you back."]]}
+],
+trust_h:"Trust, in plain words", trust_sub:"What to expect, with no vague promises.",
+t1_t:"Languages", t1_d:"Callers can speak English, Urdu or Arabic, and the agent answers in all three.",
+t2_t:"Recording consent", t2_d:"Recording is optional. If you switch it on, the greeting asks for the caller's consent first. [[Confirm this matches your setup]]",
+t3_t:"Data privacy", t3_d:"The agent collects only what a booking needs: name, phone number and preferred time. Call data is never sold. [[Confirm your privacy policy]]",
+t4_t:"Where data is stored",
+t5_t:"Human escalation", t5_d:"When the agent is unsure, it says so and passes the caller to your team.",
+pilot_h:"Try it free for 7 days.", pilot_sub:"After-hours calls only. Your team keeps the daytime calls.", pilot_badge:"7 days, after-hours calls only",
+f_name:"Your name", f_biz:"Business name", f_phone:"Phone number", f_type:"Business type", f_choose:"Choose one", f_submit:"Prepare my request",
+f_help:"This opens WhatsApp and email with your details filled in. Nothing is stored on this site.",
+f_err:"Please fill in every field and enter a valid phone number.", f_ready:"Your request is ready. Send it with:", f_wa:"Open WhatsApp", f_mail:"Send email",
+biz:["Dental or cosmetic clinic","Salon","Gym","Academy or tuition centre","Workshop","Real estate","Other"],
+about_h:"Build log and about me", about_role:"AI automation developer · Rawalpindi, Pakistan",
+about_story:"I'm Nazish Yasmeen, an AI automation developer in Rawalpindi, Pakistan. I noticed small businesses losing bookings simply because nobody could answer the phone. So I built a voice agent that answers, books and knows when to call in a human.",
+stack_h:"Tech stack", s_llm:"Language model", s_stt:"Speech-to-text", s_tts:"Text-to-speech", s_tel:"Telephony", s_cal:"Calendar",
+built_h:"What I built",
+built:["A phone agent that answers calls and books appointments","FAQ answers in English, Urdu and Arabic","A WhatsApp confirmation after each booking","Handoff to a human for tricky calls","This three-language website, in one HTML file"],
+lessons_h:"Lessons learned",
+lessons:["Keep replies short. Long answers sound bad on a phone.","Always give the caller a way to reach a human.","Repeat the booking details back before saving them.","Test with real accents, not only clean recordings."],
+gh:"View code on GitHub", video:"Watch the walkthrough", video_soon:"Walkthrough video: coming soon",
+faq_h:"Questions, answered",
+faq:[
+ ["How much does it cost?","The 7-day pilot is free. After that, pricing depends on your call volume, and you get a clear quote before you commit. [[Add your pricing]]"],
+ ["How long does setup take?","I need your services, opening hours and common questions. Then I configure and test the agent, and give you a date before you commit. [[Add typical setup time]]"],
+ ["Does it understand different accents?","It is built for English, Urdu and Arabic callers. Accents and background noise can still cause mistakes, so tricky calls go to a human."],
+ ["What if the agent doesn't know the answer?","It is set up to say so rather than guess. It takes the caller's details and passes the question to your team."],
+ ["Is my customers' data safe?","Only booking details are collected, and recording is optional with consent. The storage location is stated in the Trust section. [[Confirm your security measures]]"],
+ ["What can it connect to?","Bookings go into a calendar and confirmations go out on WhatsApp. For other tools, ask me and I'll tell you honestly whether it's possible. [[Name the calendars you support]]"],
+ ["Can I cancel anytime?","The pilot carries no obligation, and afterwards you can stop whenever you like. [[Confirm your cancellation terms]]"],
+ ["Which phone numbers does it work with?","Your current number can forward calls to the agent, or you can use a new number. Supported countries depend on the telephony provider. [[Confirm supported countries]]"]
+],
+cta_h:"Ready to stop missing calls?", cta_sub:"Try the demo, or start a free pilot.",
+foot_built:"Built by Nazish Yasmeen.", foot_contact:"Contact",
+chat:[
+ ["a","Hello, you've reached Bright Smile Dental. I'm the AI assistant. How can I help?"],
+ ["c","Hi, I'd like to book a cleaning this week."],
+ ["a","Of course. Do you prefer mornings or evenings?"],
+ ["c","Evenings, after 5."],
+ ["a","I have Thursday at 5:30 pm. May I have your name and mobile number?"],
+ ["c","Ali Raza, 03xx xxxxxxx."],
+ ["a","Thank you, Ali. Your cleaning is booked for Thursday at 5:30 pm. A WhatsApp confirmation is on its way."],
+ ["c","Do you accept my insurance?"],
+ ["a","I'm not sure about that. I'll pass your question to the clinic team and they will call you back."]
+],
+who_a:"Agent", who_c:"Caller"
+};
+
+/* NATIVE SPEAKER REVIEW NEEDED: Urdu (everyday business Urdu). Please check tone, spelling and natural phrasing. */
+T.ur = {
+meta_title:"نازش یاسمین — مقامی کاروبار کے لیے AI کال ایجنٹ",
+meta_desc:"ایک AI کال ایجنٹ جو آپ کی کالز سنتا ہے، اپائنٹمنٹ بُک کرتا ہے، عام سوالوں کے جواب دیتا ہے اور ضرورت پر انسان کو کال منتقل کرتا ہے۔ اردو، انگریزی اور عربی میں۔ 7 دن کا مفت پائلٹ۔",
+skip:"مواد پر جائیں", menu:"مینو", aria_lang:"زبان",
+nav_calc:"کیلکولیٹر", nav_demo:"ڈیمو", nav_how:"کیسے کام کرتا ہے", nav_ind:"شعبے", nav_pilot:"مفت پائلٹ", nav_about:"بلڈ لاگ", nav_faq:"سوالات",
+cta_demo:"ڈیمو آزمائیں", cta_pilot:"مفت پائلٹ بُک کریں",
+hero_eyebrow:"مقامی کاروبار کے لیے AI کال ایجنٹ",
+hero_h1:"اب کوئی کسٹمر کال مس نہیں ہوگی۔",
+hero_sub:"AI ایجنٹ آپ کا فون اٹھاتا ہے، اپائنٹمنٹ بُک کرتا ہے اور عام سوالوں کے جواب دیتا ہے، تاکہ ہر کالر کو جواب ملے۔",
+hero_note:"اردو، انگریزی اور عربی میں جواب دیتا ہے۔",
+chip1:"کال اٹھاتا ہے", chip2:"اپائنٹمنٹ بُک کرتا ہے", chip3:"سوالوں کے جواب دیتا ہے", chip4:"ضرورت پر انسان کو کال دیتا ہے",
+prob_h:"مس کال کا مطلب ہے ہاتھ سے نکلا ہوا کسٹمر۔", prob_sub:"مصروف فون آپ کی بکنگز کیسے ضائع کرتا ہے۔",
+p1_t:"کالز کا جواب نہیں ملتا", p1_d:"آپ مریض یا کلائنٹ کے ساتھ مصروف ہوتے ہیں اور فون بجتا رہتا ہے۔ کچھ کالر سیدھا کسی اور کاروبار کو فون کر لیتے ہیں۔",
+p2_t:"دفتری وقت کے بعد کی کالز", p2_d:"کسٹمر شام اور ہفتے کے آخر میں فون کرتے ہیں، جب فون اٹھانے والا کوئی نہیں ہوتا۔",
+p3_t:"ریسپشن پر بوجھ", p3_d:"ایک شخص بیک وقت مہمانوں کو سنبھال نہیں سکتا، بکنگ نہیں لے سکتا اور سوالوں کے جواب نہیں دے سکتا۔ کالرز انتظار کرتے رہ جاتے ہیں۔",
+calc_h:"مس کالز آپ کو کتنے میں پڑتی ہیں؟", calc_sub:"اپنے اعداد لکھیں۔ اندازہ ساتھ ساتھ بدلتا رہے گا۔",
+c_calls:"روزانہ کالز", c_missed:"مس ہونے والی کالز کا فیصد", c_value:"ایک بکنگ کی قیمت", c_days:"مہینے میں کام کے دن", c_cur:"کرنسی",
+c_result:"ماہانہ اندازاً ضائع ہونے والی آمدنی", c_missedcalls:"ہر ماہ تقریباً {n} کالز مس ہوتی ہیں",
+c_note:"صرف اندازہ ہے۔ آپ کے دیے گئے اعداد پر مبنی۔", c_note2:"ہر مس کال کو ایک ضائع شدہ بکنگ شمار کیا گیا ہے۔", c_cta:"دیکھیں ایجنٹ کیسے مدد کرتا ہے",
+demo_h:"خود سن کر دیکھیں۔", demo_sub:"لائیو ڈیمو لائن جلد آ رہی ہے۔ تب تک دیکھیں کہ ایک عام کال کیسے چلتی ہے۔",
+demo_badge:"ڈیمو جلد آ رہا ہے", demo_card_t:"لائیو ڈیمو: جلد دستیاب", demo_card_d:"میں ڈیمو لائن تیار کر رہی ہوں۔ پائلٹ فارم میں اپنی تفصیل چھوڑ دیں، تیار ہوتے ہی آپ کو پیغام بھیج دوں گی۔",
+demo_call:"ڈیمو لائن پر کال کریں",
+chat_label:"نمونہ گفتگو", chat_note:"یہ صرف ایک مثال ہے، کسی اصل کسٹمر کی کال نہیں۔", replay:"دوبارہ چلائیں",
+how_h:"پہلی گھنٹی سے پکی بکنگ تک", how_sub:"شروع سے آخر تک پانچ مراحل۔",
+steps:[["کال آتی ہے","کسٹمر آپ کے کاروباری نمبر پر کال کرتا ہے۔"],["ایجنٹ کال اٹھاتا ہے","کالر کو سلام کرتا ہے اور اس کی بات سنتا ہے۔"],["بکنگ محفوظ ہو جاتی ہے","اپائنٹمنٹ سیدھی آپ کے کیلنڈر میں درج ہو جاتی ہے۔"],["واٹس ایپ پر تصدیق","کسٹمر کو واٹس ایپ پر تصدیقی پیغام مل جاتا ہے۔"],["انسان کو منتقلی","مشکل یا حساس کالز آپ کی ٹیم کو دے دی جاتی ہیں۔"]],
+ind_h:"ان کاروباروں کے لیے جن کا دارومدار فون پر ہے۔", ind_sub:"اپنا شعبہ چنیں اور عام سوالات دیکھیں۔",
+ind_q:"عام سوالات", ind_ex:"نمونہ گفتگو", ind_note:"ایجنٹ وہی بتاتا ہے جو معلومات آپ اسے دیتے ہیں۔ باقی ہر بات کسی انسان کو دے دی جاتی ہے۔",
+tabs:[
+ {n:"ڈینٹل اور کاسمیٹک کلینک", q:["کیا اس ہفتے صفائی کی اپائنٹمنٹ مل سکتی ہے؟","آپ کے کھلنے کے اوقات کیا ہیں؟","کلینک کہاں ہے؟","کیا آپ دانت وائٹ کرتے ہیں؟"], x:[["c","کیا میں وائٹننگ کے مشورے کے لیے وقت لے سکتا ہوں؟"],["a","جی بالکل۔ کل دوپہر ٹھیک رہے گی یا جمعے کی صبح؟"],["c","جمعے کی صبح۔"],["a","جمعے کو ساڑھے دس بجے کا وقت خالی ہے۔ برائے مہربانی اپنا نام اور نمبر بتا دیں۔"]]},
+ {n:"سیلون اور جم", q:["کیا ہفتے کو ہیئر کٹ کا وقت مل جائے گا؟","ممبرشپ کے کون سے پیکج ہیں؟","آپ کتنے بجے بند ہوتے ہیں؟","کیا صرف خواتین کا سیشن ہوتا ہے؟"], x:[["c","کیا ہفتے کو ہیئر کٹ کا وقت مل جائے گا؟"],["a","ہفتے کو دو بجے اور چار بجے کا وقت خالی ہے۔ آپ کو کون سا ٹھیک رہے گا؟"],["c","چار بجے والا۔"],["a","بُک ہو گیا۔ میں واٹس ایپ پر تصدیق بھیج دیتا ہوں۔"]]},
+ {n:"اکیڈمیاں", q:["اگلا بیچ کب شروع ہو رہا ہے؟","آپ کون سے مضامین اور کلاسیں پڑھاتے ہیں؟","کیا میرا بچہ ٹرائل کلاس لے سکتا ہے؟","سینٹر کہاں ہے؟"], x:[["c","ریاضی کا اگلا بیچ کب شروع ہوگا؟"],["a","نویں کلاس کا اگلا بیچ اگلے مہینے کے پہلے پیر سے شروع ہوگا۔"],["c","کیا میرا بیٹا پہلے ایک کلاس لے کر دیکھ سکتا ہے؟"],["a","جی، میں ٹرائل کلاس بُک کر دیتا ہوں۔ اس کا نام اور کلاس بتا دیں۔"]]},
+ {n:"ورکشاپس اور ریئل اسٹیٹ", q:["کیا میں کل گاڑی لا سکتا ہوں؟","سروس میں عموماً کتنا وقت لگتا ہے؟","کیا تین بیڈ والا فلیٹ ابھی دستیاب ہے؟","کیا اتوار کو پراپرٹی دیکھ سکتا ہوں؟"], x:[["c","کیا تین بیڈ والا فلیٹ ابھی دستیاب ہے؟"],["a","میں لسٹنگ دیکھ لیتا ہوں۔ کیا آپ اتوار کو وزٹ کرنا چاہیں گے؟"],["c","آپ کم از کم کتنی قیمت پر راضی ہوں گے؟"],["a","یہ فیصلہ ہمارے کنسلٹنٹ کا ہے۔ میں آپ کا سوال ان تک پہنچا دیتا ہوں، وہ آپ کو کال کریں گے۔"]]}
+],
+trust_h:"اعتماد، سیدھی اور صاف بات", trust_sub:"کیا توقع رکھیں، بغیر کسی مبہم وعدے کے۔",
+t1_t:"زبانیں", t1_d:"کالر اردو، انگریزی یا عربی میں بات کر سکتے ہیں، اور ایجنٹ تینوں میں جواب دیتا ہے۔",
+t2_t:"ریکارڈنگ کی اجازت", t2_d:"ریکارڈنگ اختیاری ہے۔ اگر آپ اسے آن کریں تو شروع میں کالر سے اجازت لی جاتی ہے۔ [[Confirm this matches your setup]]",
+t3_t:"ڈیٹا کی رازداری", t3_d:"ایجنٹ صرف بکنگ کے لیے ضروری معلومات لیتا ہے: نام، فون نمبر اور پسندیدہ وقت۔ کال کا ڈیٹا کبھی فروخت نہیں کیا جاتا۔ [[Confirm your privacy policy]]",
+t4_t:"ڈیٹا کہاں محفوظ ہوتا ہے",
+t5_t:"انسان تک رسائی", t5_d:"جب ایجنٹ کو یقین نہ ہو تو وہ صاف بتا دیتا ہے اور کالر کو آپ کی ٹیم کے حوالے کر دیتا ہے۔",
+pilot_h:"7 دن مفت آزمائیں۔", pilot_sub:"صرف دفتری وقت کے بعد کی کالز۔ دن کی کالز آپ کی ٹیم کے پاس ہی رہتی ہیں۔", pilot_badge:"7 دن، صرف دفتری وقت کے بعد کی کالز",
+f_name:"آپ کا نام", f_biz:"کاروبار کا نام", f_phone:"فون نمبر", f_type:"کاروبار کی قسم", f_choose:"ایک چنیں", f_submit:"میری درخواست تیار کریں",
+f_help:"اس سے واٹس ایپ اور ای میل آپ کی تفصیل کے ساتھ کھل جائیں گے۔ اس سائٹ پر کچھ محفوظ نہیں ہوتا۔",
+f_err:"براہِ کرم تمام خانے پُر کریں اور درست فون نمبر لکھیں۔", f_ready:"آپ کی درخواست تیار ہے۔ اسے یہاں سے بھیجیں:", f_wa:"واٹس ایپ کھولیں", f_mail:"ای میل بھیجیں",
+biz:["ڈینٹل یا کاسمیٹک کلینک","سیلون","جم","اکیڈمی یا ٹیوشن سینٹر","ورکشاپ","ریئل اسٹیٹ","دیگر"],
+about_h:"بلڈ لاگ اور میرے بارے میں", about_role:"AI آٹومیشن ڈویلپر · راولپنڈی، پاکستان",
+about_story:"میں نازش یاسمین ہوں، راولپنڈی، پاکستان میں AI آٹومیشن ڈویلپر۔ میں نے دیکھا کہ چھوٹے کاروبار صرف اس لیے بکنگز کھو دیتے ہیں کہ فون اٹھانے والا کوئی نہیں ہوتا۔ اس لیے میں نے ایک وائس ایجنٹ بنایا جو کال اٹھاتا ہے، بکنگ کرتا ہے اور جانتا ہے کہ انسان کو کب بلانا ہے۔",
+stack_h:"ٹیکنالوجی اسٹیک", s_llm:"لینگویج ماڈل", s_stt:"آواز سے تحریر", s_tts:"تحریر سے آواز", s_tel:"ٹیلی فونی", s_cal:"کیلنڈر",
+built_h:"میں نے کیا بنایا",
+built:["ایک فون ایجنٹ جو کال اٹھاتا ہے اور اپائنٹمنٹ بُک کرتا ہے","اردو، انگریزی اور عربی میں عام سوالوں کے جواب","ہر بکنگ کے بعد واٹس ایپ پر تصدیق","مشکل کالز کے لیے انسان کو منتقلی","یہ تین زبانوں والی ویب سائٹ، ایک ہی HTML فائل میں"],
+lessons_h:"جو کچھ سیکھا",
+lessons:["جواب مختصر رکھیں۔ فون پر لمبے جواب اچھے نہیں لگتے۔","کالر کے لیے انسان تک پہنچنے کا راستہ ہمیشہ رکھیں۔","بکنگ محفوظ کرنے سے پہلے اس کی تفصیل دہرا کر تصدیق کریں۔","صرف صاف ریکارڈنگ پر نہیں، اصلی لہجوں پر بھی آزما کر دیکھیں۔"],
+gh:"GitHub پر کوڈ دیکھیں", video:"ویڈیو واک تھرو دیکھیں", video_soon:"واک تھرو ویڈیو: جلد آ رہی ہے",
+faq_h:"آپ کے سوالات، ہمارے جوابات",
+faq:[
+ ["اس کی قیمت کتنی ہے؟","7 دن کا پائلٹ مفت ہے۔ اس کے بعد قیمت آپ کی کالز کی تعداد پر منحصر ہے، اور فیصلے سے پہلے آپ کو صاف قیمت بتا دی جاتی ہے۔ [[Add your pricing]]"],
+ ["سیٹ اپ میں کتنا وقت لگتا ہے؟","مجھے آپ کی سروسز، کھلنے کے اوقات اور عام سوالات چاہییں۔ پھر میں ایجنٹ بنا کر آزماتی ہوں اور آپ کے فیصلے سے پہلے تاریخ بتا دیتی ہوں۔ [[Add typical setup time]]"],
+ ["کیا یہ مختلف لہجے سمجھ لیتا ہے؟","یہ اردو، انگریزی اور عربی بولنے والوں کے لیے بنایا گیا ہے۔ پھر بھی لہجے اور شور کی وجہ سے غلطی ہو سکتی ہے، اس لیے مشکل کالز انسان کے پاس چلی جاتی ہیں۔"],
+ ["اگر ایجنٹ کو جواب نہ آتا ہو تو؟","اسے اندازے سے بتانے کے بجائے صاف کہنے کے لیے سیٹ کیا جاتا ہے۔ وہ کالر کی تفصیل لیتا ہے اور سوال آپ کی ٹیم تک پہنچا دیتا ہے۔"],
+ ["کیا میرے کسٹمرز کا ڈیٹا محفوظ ہے؟","صرف بکنگ کی معلومات لی جاتی ہیں، اور ریکارڈنگ اختیاری ہے اور اجازت کے ساتھ ہوتی ہے۔ ڈیٹا کہاں رکھا جاتا ہے، یہ اعتماد کے حصے میں لکھا ہے۔ [[Confirm your security measures]]"],
+ ["یہ کس چیز سے جڑ سکتا ہے؟","بکنگز کیلنڈر میں جاتی ہیں اور تصدیق واٹس ایپ پر بھیجی جاتی ہے۔ کسی اور ٹول کے بارے میں مجھ سے پوچھ لیں، میں صاف بتا دوں گی کہ ہو سکتا ہے یا نہیں۔ [[Name the calendars you support]]"],
+ ["کیا میں جب چاہوں بند کر سکتا ہوں؟","پائلٹ میں کوئی پابندی نہیں، اور اس کے بعد بھی آپ جب چاہیں روک سکتے ہیں۔ [[Confirm your cancellation terms]]"],
+ ["یہ کن فون نمبروں کے ساتھ چلتا ہے؟","آپ کا موجودہ نمبر کالز ایجنٹ کو فارورڈ کر سکتا ہے، یا آپ نیا نمبر لے سکتے ہیں۔ کون سے ممالک کے نمبر چلیں گے، یہ ٹیلی فونی پرووائیڈر پر منحصر ہے۔ [[Confirm supported countries]]"]
+],
+cta_h:"کالز مس کرنا بند کرنے کے لیے تیار ہیں؟", cta_sub:"ڈیمو آزمائیں یا مفت پائلٹ شروع کریں۔",
+foot_built:"نازش یاسمین کی تیار کردہ۔", foot_contact:"رابطہ",
+chat:[
+ ["a","السلام علیکم، آپ برائٹ سمائل ڈینٹل سے بات کر رہے ہیں۔ میں AI اسسٹنٹ ہوں۔ میں آپ کی کیا مدد کر سکتا ہوں؟"],
+ ["c","جی، مجھے اس ہفتے دانتوں کی صفائی کے لیے وقت چاہیے۔"],
+ ["a","جی ضرور۔ آپ کو صبح کا وقت ٹھیک رہے گا یا شام کا؟"],
+ ["c","شام کا، پانچ بجے کے بعد۔"],
+ ["a","جمعرات کو شام ساڑھے پانچ بجے کا وقت خالی ہے۔ برائے مہربانی اپنا نام اور موبائل نمبر بتا دیں۔"],
+ ["c","علی رضا، 03xx xxxxxxx۔"],
+ ["a","شکریہ علی صاحب۔ آپ کی صفائی کی اپائنٹمنٹ جمعرات شام ساڑھے پانچ بجے کے لیے بُک ہو گئی ہے۔ واٹس ایپ پر تصدیق بھیجی جا رہی ہے۔"],
+ ["c","کیا آپ میری انشورنس قبول کرتے ہیں؟"],
+ ["a","مجھے اس بارے میں یقین نہیں ہے۔ میں آپ کا سوال کلینک کی ٹیم تک پہنچا دیتا ہوں، وہ آپ کو واپس کال کریں گے۔"]
+],
+who_a:"ایجنٹ", who_c:"کالر"
+};
+
+/* NATIVE SPEAKER REVIEW NEEDED: Arabic (Modern Standard Arabic, Gulf-friendly tone). Please check wording and terminology. */
+T.ar = {
+meta_title:"نازش ياسمين — وكيل اتصال بالذكاء الاصطناعي للأعمال المحلية",
+meta_desc:"وكيل ذكي يرد على مكالماتك، ويحجز المواعيد، ويجيب عن الأسئلة الشائعة، ويحوّل المتصل إلى موظف عند الحاجة. بالعربية والإنجليزية والأردية. تجربة مجانية لمدة 7 أيام.",
+skip:"انتقل إلى المحتوى", menu:"القائمة", aria_lang:"اللغة",
+nav_calc:"الحاسبة", nav_demo:"التجربة", nav_how:"كيف يعمل", nav_ind:"القطاعات", nav_pilot:"تجربة مجانية", nav_about:"سجل البناء", nav_faq:"الأسئلة",
+cta_demo:"جرّب العرض التجريبي", cta_pilot:"احجز تجربة مجانية",
+hero_eyebrow:"وكيل اتصال بالذكاء الاصطناعي للأعمال المحلية",
+hero_h1:"لا تفوّت أي مكالمة من عملائك بعد اليوم.",
+hero_sub:"يرد وكيل الذكاء الاصطناعي على هاتفك، ويحجز المواعيد، ويجيب عن الأسئلة الشائعة، فيحصل كل متصل على رد.",
+hero_note:"يرد بالعربية والإنجليزية والأردية.",
+chip1:"يرد على المكالمات", chip2:"يحجز المواعيد", chip3:"يجيب عن الأسئلة الشائعة", chip4:"يحوّل إلى موظف عند الحاجة",
+prob_h:"المكالمة الفائتة تعني عميلًا خسرته.", prob_sub:"ثلاث طرق يكلّفك بها الهاتف المشغول حجوزات.",
+p1_t:"مكالمات بلا رد", p1_d:"تكون مع مريض أو عميل والهاتف يرن. بعض المتصلين ينتقلون ببساطة إلى نشاط تجاري آخر.",
+p2_t:"مكالمات خارج الدوام", p2_d:"يتصل العملاء مساءً وفي عطلة نهاية الأسبوع، حين لا يوجد من يرد.",
+p3_t:"ضغط على الاستقبال", p3_d:"لا يستطيع شخص واحد استقبال الزوار وتسجيل الحجوزات والإجابة عن الأسئلة في الوقت نفسه. فيبقى المتصلون في الانتظار.",
+calc_h:"كم تكلّفك المكالمات الفائتة؟", calc_sub:"أدخل أرقامك، ويتحدّث التقدير فورًا أثناء الكتابة.",
+c_calls:"عدد المكالمات يوميًا", c_missed:"نسبة المكالمات الفائتة", c_value:"قيمة الحجز الواحد", c_days:"أيام العمل في الشهر", c_cur:"العملة",
+c_result:"الإيراد الشهري الضائع (تقدير)", c_missedcalls:"نحو {n} مكالمة فائتة شهريًا",
+c_note:"تقدير فقط، بناءً على مدخلاتك.", c_note2:"تُحتسب كل مكالمة فائتة كحجز واحد ضائع.", c_cta:"اعرف كيف يساعدك الوكيل",
+demo_h:"اسمعه بنفسك.", demo_sub:"خط التجربة المباشر قادم قريبًا. وفي الأثناء، اطّلع على سير مكالمة نموذجية.",
+demo_badge:"التجربة قريبًا", demo_card_t:"تجربة مباشرة: قريبًا", demo_card_d:"أجهّز حاليًا خط التجربة. اترك بياناتك في نموذج التجربة المجانية وسأراسلك عند جاهزيته.",
+demo_call:"اتصل بخط التجربة",
+chat_label:"محادثة نموذجية", chat_note:"مثال توضيحي وليس مكالمة عميل حقيقية.", replay:"إعادة التشغيل",
+how_h:"من أول رنّة إلى حجز مؤكَّد", how_sub:"خمس خطوات من البداية إلى النهاية.",
+steps:[["وصول المكالمة","يتصل العميل برقم نشاطك التجاري."],["الوكيل يرد","يرحّب بالمتصل ويستمع إلى طلبه."],["حفظ الحجز","يُسجَّل الموعد مباشرة في تقويمك."],["تأكيد عبر واتساب","يصل العميل تأكيد عبر واتساب."],["التحويل إلى موظف","تُحوَّل المكالمات المعقدة أو الحساسة إلى فريقك."]],
+ind_h:"مصمَّم للأعمال التي تعتمد على الهاتف.", ind_sub:"اختر قطاعك لترى الأسئلة المعتادة.",
+ind_q:"أسئلة معتادة", ind_ex:"مثال على حوار", ind_note:"يجيب الوكيل بالمعلومات التي تزوّده بها. وأي شيء آخر يُحوَّل إلى موظف.",
+tabs:[
+ {n:"عيادات الأسنان والتجميل", q:["هل يمكنني حجز تنظيف أسنان هذا الأسبوع؟","ما ساعات الدوام؟","أين تقع العيادة؟","هل تقدمون تبييض الأسنان؟"], x:[["c","هل يمكنني حجز استشارة لتبييض الأسنان؟"],["a","بالتأكيد. هل يناسبك بعد ظهر الغد أم صباح الجمعة؟"],["c","صباح الجمعة."],["a","الموعد متاح يوم الجمعة الساعة 10:30. هل تزوّدني باسمك ورقم هاتفك؟"]]},
+ {n:"الصالونات والنوادي الرياضية", q:["هل يوجد موعد لقص الشعر يوم السبت؟","ما خيارات الاشتراك لديكم؟","متى تغلقون؟","هل توجد حصة للسيدات فقط؟"], x:[["c","هل يوجد موعد لقص الشعر يوم السبت؟"],["a","المواعيد المتاحة السبت الساعة 2 و4 مساءً. أيهما يناسبك؟"],["c","الساعة 4 من فضلك."],["a","تم الحجز. سأرسل لك تأكيدًا عبر واتساب."]]},
+ {n:"الأكاديميات", q:["متى تبدأ الدفعة القادمة؟","ما المواد والصفوف التي تدرّسونها؟","هل يمكن لابني حضور حصة تجريبية؟","أين يقع المركز؟"], x:[["c","متى تبدأ دفعة الرياضيات القادمة؟"],["a","تبدأ دفعة الصف التاسع القادمة في أول اثنين من الشهر المقبل."],["c","هل يمكن لابني حضور حصة تجريبية أولًا؟"],["a","نعم، يمكنني حجز حصة تجريبية. ما اسمه وصفه الدراسي؟"]]},
+ {n:"الورش والعقارات", q:["هل يمكنني إحضار سيارتي غدًا؟","كم تستغرق الصيانة عادةً؟","هل الشقة ذات الغرف الثلاث ما زالت متاحة؟","هل يمكنني معاينة العقار يوم الأحد؟"], x:[["c","هل الشقة ذات الغرف الثلاث ما زالت متاحة؟"],["a","يمكنني التحقق من تفاصيل الإعلان. هل ترغب في معاينة يوم الأحد؟"],["c","ما أقل سعر تقبلون به؟"],["a","هذا قرار مستشارنا العقاري. سأنقل سؤالك إليه وسيتصل بك."]]}
+],
+trust_h:"الثقة، بكلمات واضحة", trust_sub:"ماذا تتوقع، دون وعود غامضة.",
+t1_t:"اللغات", t1_d:"يمكن للمتصل التحدث بالعربية أو الإنجليزية أو الأردية، ويرد الوكيل بها جميعًا.",
+t2_t:"موافقة التسجيل", t2_d:"التسجيل اختياري. وإذا فعّلته، تطلب التحية موافقة المتصل أولًا. [[Confirm this matches your setup]]",
+t3_t:"خصوصية البيانات", t3_d:"يجمع الوكيل ما يحتاجه الحجز فقط: الاسم ورقم الهاتف والوقت المفضل. ولا تُباع بيانات المكالمات أبدًا. [[Confirm your privacy policy]]",
+t4_t:"مكان تخزين البيانات",
+t5_t:"التحويل إلى موظف", t5_d:"عندما لا يكون الوكيل متأكدًا، يقول ذلك بوضوح ويحوّل المتصل إلى فريقك.",
+pilot_h:"جرّبه مجانًا لمدة 7 أيام.", pilot_sub:"للمكالمات خارج ساعات الدوام فقط. ويبقى فريقك مسؤولًا عن مكالمات النهار.", pilot_badge:"7 أيام، للمكالمات خارج الدوام فقط",
+f_name:"اسمك", f_biz:"اسم النشاط التجاري", f_phone:"رقم الهاتف", f_type:"نوع النشاط", f_choose:"اختر نوعًا", f_submit:"جهّز طلبي",
+f_help:"سيفتح هذا واتساب والبريد الإلكتروني ببياناتك جاهزة. ولا يُخزَّن أي شيء في هذا الموقع.",
+f_err:"يرجى تعبئة جميع الحقول وإدخال رقم هاتف صحيح.", f_ready:"طلبك جاهز. أرسله عبر:", f_wa:"افتح واتساب", f_mail:"أرسل بريدًا إلكترونيًا",
+biz:["عيادة أسنان أو تجميل","صالون","نادٍ رياضي","أكاديمية أو مركز دروس","ورشة","عقارات","أخرى"],
+about_h:"سجل البناء ونبذة عني", about_role:"مطوّرة أتمتة بالذكاء الاصطناعي · روالبندي، باكستان",
+about_story:"أنا نازش ياسمين، مطوّرة أتمتة بالذكاء الاصطناعي في روالبندي بباكستان. لاحظتُ أن الأعمال الصغيرة تخسر حجوزات لمجرد أن أحدًا لا يرد على الهاتف. فبنيتُ وكيلًا صوتيًا يرد ويحجز ويعرف متى يستدعي موظفًا.",
+stack_h:"التقنيات المستخدمة", s_llm:"النموذج اللغوي", s_stt:"تحويل الكلام إلى نص", s_tts:"تحويل النص إلى كلام", s_tel:"الاتصالات الهاتفية", s_cal:"التقويم",
+built_h:"ما الذي بنيته",
+built:["وكيل هاتفي يرد على المكالمات ويحجز المواعيد","إجابات عن الأسئلة الشائعة بالعربية والإنجليزية والأردية","تأكيد عبر واتساب بعد كل حجز","تحويل المكالمات المعقدة إلى موظف","هذا الموقع بثلاث لغات في ملف HTML واحد"],
+lessons_h:"دروس مستفادة",
+lessons:["اجعل الردود قصيرة، فالإجابات الطويلة لا تناسب الهاتف.","وفّر للمتصل دائمًا طريقًا للوصول إلى موظف.","أعد تلاوة تفاصيل الحجز على المتصل قبل حفظها.","اختبر بلهجات حقيقية، لا بتسجيلات نظيفة فقط."],
+gh:"عرض الشيفرة على GitHub", video:"شاهد الشرح المصوّر", video_soon:"فيديو الشرح: قريبًا",
+faq_h:"أسئلتكم وإجاباتها",
+faq:[
+ ["كم التكلفة؟","التجربة لمدة 7 أيام مجانية. وبعدها يعتمد السعر على عدد مكالماتك، وتحصل على عرض سعر واضح قبل أن تلتزم. [[Add your pricing]]"],
+ ["كم يستغرق الإعداد؟","أحتاج إلى خدماتك وساعات دوامك وأسئلة عملائك المعتادة. ثم أضبط الوكيل وأختبره، وأخبرك بالموعد قبل أن تلتزم. [[Add typical setup time]]"],
+ ["هل يفهم اللهجات المختلفة؟","صُمّم للمتصلين بالعربية والإنجليزية والأردية. ومع ذلك قد تؤدي اللهجات والضوضاء إلى أخطاء، ولذلك تُحوَّل المكالمات المعقدة إلى موظف."],
+ ["ماذا لو لم يعرف الوكيل الإجابة؟","هو مضبوط على أن يقول ذلك بدل التخمين. فيأخذ بيانات المتصل وينقل السؤال إلى فريقك."],
+ ["هل بيانات عملائي آمنة؟","تُجمع بيانات الحجز فقط، والتسجيل اختياري وبموافقة المتصل. ومكان التخزين مذكور في قسم الثقة. [[Confirm your security measures]]"],
+ ["بماذا يمكن ربطه؟","تُحفظ الحجوزات في تقويم، وتُرسل التأكيدات عبر واتساب. وأي أداة أخرى اسألني عنها وسأخبرك بصراحة إن كان ذلك ممكنًا. [[Name the calendars you support]]"],
+ ["هل يمكنني الإلغاء في أي وقت؟","التجربة لا تُلزمك بشيء، وبعدها يمكنك التوقف متى شئت. [[Confirm your cancellation terms]]"],
+ ["مع أي أرقام هاتف يعمل؟","يمكن تحويل مكالمات رقمك الحالي إلى الوكيل، أو يمكنك استخدام رقم جديد. وتعتمد الدول المدعومة على مزوّد الاتصالات. [[Confirm supported countries]]"]
+],
+cta_h:"مستعد لإنهاء المكالمات الفائتة؟", cta_sub:"جرّب العرض التجريبي أو ابدأ تجربة مجانية.",
+foot_built:"من تطوير نازش ياسمين.", foot_contact:"التواصل",
+chat:[
+ ["a","مرحبًا، معكم عيادة الابتسامة المشرقة للأسنان. أنا المساعد الذكي. كيف أستطيع مساعدتك؟"],
+ ["c","مرحبًا، أريد حجز موعد لتنظيف الأسنان هذا الأسبوع."],
+ ["a","بكل سرور. هل تفضّل الصباح أم المساء؟"],
+ ["c","المساء، بعد الساعة 5."],
+ ["a","لدي موعد يوم الخميس الساعة 5:30 مساءً. هل تزوّدني باسمك ورقم جوالك؟"],
+ ["c","علي رضا، 03xx xxxxxxx."],
+ ["a","شكرًا يا علي. تم حجز موعد التنظيف يوم الخميس الساعة 5:30 مساءً، وسيصلك تأكيد عبر واتساب."],
+ ["c","هل تقبلون التأمين الخاص بي؟"],
+ ["a","لست متأكدًا من ذلك. سأنقل سؤالك إلى فريق العيادة وسيتصلون بك."]
+],
+who_a:"الوكيل", who_c:"المتصل"
+};
+
+/* ===== Logic ===== */
+var LANGS = { en:{dir:"ltr",loc:"en-GB",og:"en_GB"}, ur:{dir:"rtl",loc:"ur-PK-u-nu-latn",og:"ur_PK"}, ar:{dir:"rtl",loc:"ar-AE-u-nu-latn",og:"ar_AE"} };
+var LABEL = { en:"EN", ur:"اردو", ar:"العربية" };
+var STEP_ICONS = ["phone","mic","calendar","chat","handoff"];
+var CUR_DEFAULT = { PKR:5000, AED:150, SAR:150, GBP:60, AUD:80, USD:50 };
+var lang = "en";
+var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var $ = function(s){ return document.querySelector(s); };
+var $$ = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
+var root = document.documentElement;
+root.classList.add("js");
+
+function ph(s){ return String(s).replace(/\[\[(.+?)\]\]/g, '<span class="ph" dir="ltr">[$1]</span>'); }
+function plain(s){ return String(s).replace(/\[\[(.+?)\]\]/g, "[$1]"); }
+function tx(k){ var d = T[lang]; return (d && d[k] !== undefined) ? d[k] : T.en[k]; }
+
+/* ----- wave ----- */
+(function(){
+  var w = $("#wave"), n = 56, html = "";
+  for (var i = 0; i < n; i++){
+    var env = Math.sin(Math.PI * (i + 0.5) / n);
+    var h = Math.round(12 + 88 * env * (0.55 + 0.45 * Math.abs(Math.sin(i * 0.9) * Math.cos(i * 0.31))));
+    html += '<i style="--i:' + i + ';--h:' + h + '"></i>';
+  }
+  w.innerHTML = html;
+  $$("[data-demo-btn]").forEach(function(b){
+    ["mouseenter","focus","touchstart"].forEach(function(e){ b.addEventListener(e, function(){ w.classList.add("active"); }, {passive:true}); });
+    ["mouseleave","blur","touchend"].forEach(function(e){ b.addEventListener(e, function(){ w.classList.remove("active"); }, {passive:true}); });
+  });
+})();
+
+/* ----- language switch controls ----- */
+$$("[data-lang-switch]").forEach(function(c){
+  c.className = "lang"; c.setAttribute("role","group");
+  ["en","ur","ar"].forEach(function(l){
+    var b = document.createElement("button");
+    b.type = "button"; b.setAttribute("lang", l); b.setAttribute("data-lang", l); b.textContent = LABEL[l];
+    b.setAttribute("aria-pressed","false");
+    c.appendChild(b);
+  });
+  c.addEventListener("click", function(e){
+    var b = e.target.closest("button[data-lang]");
+    if (b) setLang(b.getAttribute("data-lang"), true);
+  });
+});
+
+/* ----- rendering helpers ----- */
+function renderSteps(){
+  $("#steps").innerHTML = tx("steps").map(function(s,i){
+    return '<li class="step"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-' + STEP_ICONS[i] + '"/></svg><b class="n">' + (i+1) + '</b></span><h3>' + s[0] + '</h3><p>' + s[1] + '</p></li>';
+  }).join("");
+}
+function bubble(m){
+  return '<div class="msg ' + m[0] + '"><small>' + (m[0] === "a" ? tx("who_a") : tx("who_c")) + '</small>' + m[1] + '</div>';
+}
+var tabIdx = 0;
+function renderTabs(){
+  var list = $("#tablist"), tabs = tx("tabs");
+  list.innerHTML = "";
+  tabs.forEach(function(t,i){
+    var b = document.createElement("button");
+    b.type = "button"; b.id = "tab" + i; b.setAttribute("role","tab");
+    b.setAttribute("aria-controls","tabpanel");
+    b.setAttribute("aria-selected", i === tabIdx ? "true" : "false");
+    b.tabIndex = i === tabIdx ? 0 : -1;
+    b.textContent = t.n;
+    b.addEventListener("click", function(){ selectTab(i, false); });
+    list.appendChild(b);
+  });
+  fillPanel();
+}
+function fillPanel(){
+  var t = tx("tabs")[tabIdx], p = $("#tabpanel");
+  p.setAttribute("aria-labelledby", "tab" + tabIdx);
+  p.innerHTML = '<div class="two"><div><h3>' + tx("ind_q") + '</h3><ul class="qs">' +
+    t.q.map(function(q){ return '<li><svg class="ico" aria-hidden="true"><use href="#i-q"/></svg><span>' + q + '</span></li>'; }).join("") +
+    '</ul></div><div><h3>' + tx("ind_ex") + '</h3><div class="mini">' + t.x.map(bubble).join("") + '</div></div></div>';
+}
+function selectTab(i, focus){
+  tabIdx = i;
+  $$("#tablist button").forEach(function(b,j){
+    b.setAttribute("aria-selected", j === i ? "true" : "false");
+    b.tabIndex = j === i ? 0 : -1;
+  });
+  fillPanel();
+  if (focus) $("#tab" + i).focus();
+}
+$("#tablist").addEventListener("keydown", function(e){
+  var n = tx("tabs").length, rtl = root.dir === "rtl", next = null;
+  if (e.key === "ArrowRight") next = rtl ? tabIdx - 1 : tabIdx + 1;
+  else if (e.key === "ArrowLeft") next = rtl ? tabIdx + 1 : tabIdx - 1;
+  else if (e.key === "Home") next = 0;
+  else if (e.key === "End") next = n - 1;
+  if (next === null) return;
+  e.preventDefault();
+  selectTab((next + n) % n, true);
+});
+var faqOpen = {};
+function renderFaq(){
+  $("#faqList").innerHTML = tx("faq").map(function(f,i){
+    var open = !!faqOpen[i];
+    return '<div class="faq-item' + (open ? ' open' : '') + '"><h3><button type="button" id="fq' + i + '" aria-expanded="' + open + '" aria-controls="fa' + i + '" data-i="' + i + '"><span>' + f[0] + '</span><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>' +
+      '<div class="faq-panel" id="fa' + i + '" role="region" aria-labelledby="fq' + i + '"><div><p>' + ph(f[1]) + '</p></div></div></div>';
+  }).join("");
+}
+$("#faqList").addEventListener("click", function(e){
+  var b = e.target.closest("button[data-i]"); if (!b) return;
+  var i = b.getAttribute("data-i"), item = b.closest(".faq-item");
+  faqOpen[i] = !faqOpen[i];
+  item.classList.toggle("open", faqOpen[i]);
+  b.setAttribute("aria-expanded", faqOpen[i] ? "true" : "false");
+});
+function renderLists(){
+  var chk = '<svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>';
+  $("#builtList").innerHTML = tx("built").map(function(s){ return '<li>' + chk + '<span>' + s + '</span></li>'; }).join("");
+  $("#lessonList").innerHTML = tx("lessons").map(function(s){ return '<li>' + chk + '<span>' + s + '</span></li>'; }).join("");
+}
+function renderBiz(){
+  var sel = $("#fType"), cur = sel.value;
+  sel.innerHTML = '<option value="">' + tx("f_choose") + '</option>' + tx("biz").map(function(b,i){ return '<option value="' + i + '">' + b + '</option>'; }).join("");
+  sel.value = cur;
+}
+
+/* ----- sample chat with typing animation ----- */
+var chatTimers = [], chatSeen = false;
+function stopChat(){ chatTimers.forEach(clearTimeout); chatTimers = []; }
+function playChat(){
+  stopChat();
+  var box = $("#chat"), msgs = tx("chat"), t = 0;
+  box.innerHTML = "";
+  if (reduce){ box.innerHTML = msgs.map(bubble).join(""); return; }
+  msgs.forEach(function(m){
+    var isA = m[0] === "a", typing;
+    if (isA){
+      t += 500;
+      chatTimers.push(setTimeout(function(){
+        typing = document.createElement("div");
+        typing.className = "msg a"; typing.setAttribute("aria-hidden","true");
+        typing.innerHTML = '<span class="typing"><i></i><i></i><i></i></span>';
+        box.appendChild(typing);
+      }, t));
+      t += 1000;
+      chatTimers.push(setTimeout(function(){
+        if (typing && typing.parentNode) typing.parentNode.removeChild(typing);
+        box.insertAdjacentHTML("beforeend", bubble(m));
+      }, t));
+    } else {
+      t += 800;
+      chatTimers.push(setTimeout(function(){ box.insertAdjacentHTML("beforeend", bubble(m)); }, t));
+    }
+  });
+}
+$("#replay").addEventListener("click", function(){ chatSeen = true; playChat(); });
+
+/* ----- calculator ----- */
+var cCalls = $("#cCalls"), cDays = $("#cDays"), cPct = $("#cPct"), cVal = $("#cVal"), cCur = $("#cCur");
+var shown = 0, raf = 0, srTimer = 0, valTouched = false, target = 0;
+function num(el, max){
+  var v = parseFloat(el.value);
+  if (!isFinite(v) || v < 0) return 0;
+  return Math.min(v, max || 1e9);
+}
+function money(v){
+  try { return new Intl.NumberFormat(LANGS[lang].loc, {style:"currency", currency:cCur.value, maximumFractionDigits:0}).format(v); }
+  catch(e){ return cCur.value + " " + Math.round(v); }
+}
+function count(v){
+  try { return new Intl.NumberFormat(LANGS[lang].loc, {maximumFractionDigits:0}).format(v); }
+  catch(e){ return String(Math.round(v)); }
+}
+function paint(v){ $("#cOut").textContent = money(v); }
+function calc(instant){
+  var calls = num(cCalls, 100000), days = num(cDays, 31), pct = Math.min(100, num(cPct, 100)), val = num(cVal, 1e9);
+  var missed = calls * days * pct / 100;
+  var lost = missed * val;
+  if (!isFinite(lost)) lost = 0;
+  $("#cPctOut").textContent = pct + "%";
+  $("#cMissed").textContent = tx("c_missedcalls").replace("{n}", count(Math.round(missed)));
+  target = lost;
+  cancelAnimationFrame(raf);
+  if (instant || reduce){ shown = lost; paint(lost); }
+  else {
+    var from = shown, start = null, dur = 550;
+    var step = function(ts){
+      if (start === null) start = ts;
+      var p = Math.min(1, (ts - start) / dur), e = 1 - Math.pow(1 - p, 3);
+      shown = from + (lost - from) * e; paint(shown);
+      if (p < 1) raf = requestAnimationFrame(step); else { shown = lost; paint(lost); }
+    };
+    raf = requestAnimationFrame(step);
+  }
+  clearTimeout(srTimer);
+  srTimer = setTimeout(function(){ $("#cSr").textContent = tx("c_result") + ": " + money(target); }, 800);
+}
+[cCalls, cDays, cPct, cVal].forEach(function(el){
+  el.addEventListener("input", function(){ if (el === cVal) valTouched = true; calc(false); });
+});
+cCur.addEventListener("change", function(){
+  if (!valTouched){ cVal.value = CUR_DEFAULT[cCur.value] || 100; }
+  calc(false);
+});
+
+/* ----- pilot form ----- */
+$("#pilotForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var f = { name:$("#fName"), biz:$("#fBiz"), phone:$("#fPhone"), type:$("#fType") }, bad = null;
+  Object.keys(f).forEach(function(k){
+    var v = f[k].value.trim(), ok = !!v;
+    if (k === "phone") ok = (v.match(/\d/g) || []).length >= 7;
+    f[k].setAttribute("aria-invalid", ok ? "false" : "true");
+    if (!ok && !bad) bad = f[k];
+  });
+  if (bad){ $("#fErr").hidden = false; $("#fOk").hidden = true; bad.focus(); return; }
+  $("#fErr").hidden = true;
+  var msg = "Hello Nazish, I would like the free 7-day pilot (after-hours calls only).\n\nName: " + f.name.value.trim() +
+    "\nBusiness: " + f.biz.value.trim() + "\nPhone: " + f.phone.value.trim() +
+    "\nBusiness type: " + T.en.biz[parseInt(f.type.value, 10)] + "\nWebsite language: " + lang.toUpperCase();
+  $("#waLink").href = "https://wa.me/" + WHATSAPP_NUMBER.replace(/\D/g,"") + "?text=" + encodeURIComponent(msg);
+  $("#mailLink").href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Free pilot request") + "&body=" + encodeURIComponent(msg);
+  $("#fOk").hidden = false; $("#fOk").focus();
+});
+
+/* ----- demo / video settings ----- */
+(function(){
+  if (DEMO_PHONE){
+    $("#demoSoon").hidden = true; $("#demoLive").hidden = false;
+    $("#demoNum").textContent = DEMO_PHONE;
+    $("#demoTel").href = "tel:" + DEMO_PHONE.replace(/[^\d+]/g, "");
+  }
+  if (VIDEO_URL){
+    $("#videoLink").hidden = false; $("#videoLink").href = VIDEO_URL; $("#videoSoon").hidden = true;
+  }
+})();
+
+/* ----- apply a language ----- */
+function setMeta(sel, v){ var m = $(sel); if (m) m.setAttribute("content", v); }
+function setLang(l, persist){
+  if (!LANGS[l]) l = "en";
+  lang = l;
+  root.lang = l; root.dir = LANGS[l].dir;
+  if (persist){ try { localStorage.setItem("lang", l); } catch(e){} }
+  var d = T[l];
+  document.title = d.meta_title;
+  setMeta('meta[name="description"]', d.meta_desc);
+  setMeta('meta[property="og:title"]', d.meta_title);
+  setMeta('meta[property="og:description"]', d.hero_h1 + " " + d.hero_note);
+  setMeta('meta[property="og:locale"]', LANGS[l].og);
+  $$("[data-i18n]").forEach(function(el){ el.innerHTML = ph(tx(el.getAttribute("data-i18n")) || ""); });
+  $$("[data-i18n-attr]").forEach(function(el){
+    el.getAttribute("data-i18n-attr").split(";").forEach(function(pair){
+      var kv = pair.split(":"); el.setAttribute(kv[0], plain(tx(kv[1])));
+    });
+  });
+  $$(".lang").forEach(function(c){
+    c.setAttribute("aria-label", d.aria_lang);
+    Array.prototype.forEach.call(c.children, function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-lang") === l ? "true" : "false"); });
+  });
+  $("#chat").setAttribute("aria-label", d.chat_label);
+  renderSteps(); renderTabs(); renderFaq(); renderLists(); renderBiz();
+  calc(true);
+  if (chatSeen) playChat();
+}
+
+/* ----- menu ----- */
+var menuBtn = $("#menuBtn"), drawer = $("#drawer");
+function toggleMenu(open){
+  drawer.classList.toggle("open", open);
+  menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  menuBtn.querySelector("use").setAttribute("href", open ? "#i-close" : "#i-menu");
+}
+menuBtn.addEventListener("click", function(){ toggleMenu(!drawer.classList.contains("open")); });
+drawer.addEventListener("click", function(e){ if (e.target.closest("a")) toggleMenu(false); });
+document.addEventListener("keydown", function(e){ if (e.key === "Escape" && drawer.classList.contains("open")){ toggleMenu(false); menuBtn.focus(); } });
+
+/* ----- scroll reveal ----- */
+(function(){
+  var items = $$(".reveal"), flow = $("#flow"), chatCard = $("#chatCard");
+  function show(el){
+    el.classList.add("in");
+    if (el === flow) flow.classList.add("in");
+    if (el === chatCard && !chatSeen){ chatSeen = true; playChat(); }
+  }
+  if (!("IntersectionObserver" in window) || reduce){
+    items.forEach(function(el){ el.classList.add("in"); });
+    chatSeen = true; return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if (en.isIntersecting){ show(en.target); io.unobserve(en.target); } });
+  }, { threshold: 0.15 });
+  items.forEach(function(el){ io.observe(el); });
+})();
+
+/* ----- start ----- */
+(function(){
+  var start = "en", q = null, saved = null;
+  try { q = new URLSearchParams(location.search).get("lang"); } catch(e){}
+  try { saved = localStorage.getItem("lang"); } catch(e){}
+  var nav = ((navigator.languages && navigator.languages[0]) || navigator.language || "en").toLowerCase();
+  if (q && LANGS[q.toLowerCase()]) start = q.toLowerCase();
+  else if (saved && LANGS[saved]) start = saved;
+  else if (nav.indexOf("ur") === 0) start = "ur";
+  else if (nav.indexOf("ar") === 0) start = "ar";
+  cVal.value = CUR_DEFAULT[cCur.value];
+  setLang(start, false);
+})();
+})();
+</script>
+</body>
+</html>
